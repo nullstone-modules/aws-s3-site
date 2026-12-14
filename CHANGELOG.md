@@ -1,3 +1,6 @@
+# 0.17.1 (Dec 14, 2026)
+* Pinned `s3site-appscaffold` to `~> 0.1.0`. `0.17.0` could resolve an older scaffold and fail with `Output refers to sensitive values`.
+
 # 0.17.0 (Dec 14, 2026)
 * Replaced the log reader IAM user and access key with an IAM role assumed by the Nullstone agent.
 * `log_reader` and `metrics_reader` outputs are now `{ role_arn, session_duration }` and no longer sensitive.

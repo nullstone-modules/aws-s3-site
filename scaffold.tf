@@ -1,5 +1,6 @@
 module "scaffold" {
-  source = "registry.terraform.io/nullstone-modules/s3site-appscaffold/aws"
+  source  = "registry.terraform.io/nullstone-modules/s3site-appscaffold/aws"
+  version = "~> 0.1.0"
 
   block_ref       = data.ns_workspace.this.block_ref
   resource_suffix = random_string.resource_suffix.result
