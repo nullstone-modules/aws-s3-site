@@ -1,3 +1,10 @@
+# 0.17.0 (Dec 14, 2026)
+* Replaced the log reader IAM user and access key with an IAM role assumed by the Nullstone agent.
+* `log_reader` and `metrics_reader` outputs are now `{ role_arn, session_duration }` and no longer sensitive.
+* Upgrading destroys the `log-reader-*` IAM user and its access key.
+* Requires `s3site-appscaffold` `0.0.3` or later.
+* Switched to OpenTofu.
+
 # 0.16.0 (Oct 2, 2026)
 * Upgraded `nullstone-io/ns` provider to `~> 0.13.0`.
 * Replaced `ns_env_variables` with the layered `ns_env_values` and `ns_env_platform_data` data sources to aggregate environment variables.
